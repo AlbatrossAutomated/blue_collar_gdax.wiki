@@ -96,7 +96,7 @@ Which reduces to:
 <!-- Q_{B} = \frac{I\cdot2Bal}{(f + 1)\ MP^2\ {Cov\ {(2-Cov)}}} -->
 
 ### Why the Change?
-BDI used to be calculated and QUANTITY per trade was a setting. For example if
+BDI used to be calculated with QUANTITY per trade as a setting. For example if
 desired coverage was 25%, and the price of the crypto was $100, and QUANTITY was
 set at 2.0, the bot calculated a static nominal price difference between buy down
 orders for 2.0 crypto that ensured their affordability down to $75.
